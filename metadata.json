@@ -1,0 +1,6 @@
+{
+  "name": "FI Launcher",
+  "description": "Ultra-lightweight, zero-bloat offline AOSP-style Android Home Launcher.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

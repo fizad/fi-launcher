@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FI Launcher</string>
+    <string name="search_apps_hint">Search apps</string>
+    <string name="cd_search_icon">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_open_all_apps">Open all apps</string>
+    <string name="cd_close_drawer">Close app drawer</string>
+    <string name="no_matching_apps">No apps found</string>
+    <string name="empty_dock_hint">Swipe up for all apps</string>
+    <string name="action_pin_to_home">Pin to Home</string>
+    <string name="action_unpin_from_home">Unpin from Home</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="app_launch_error">Unable to launch %1$s</string>
+    <string name="app_uninstall_error">Unable to open uninstall screen</string>
+</resources>

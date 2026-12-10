@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="drawer_background">#F2141619</color>
+    <color name="search_pill_background">#EB24262B</color>
+    <color name="search_pill_stroke">#24FFFFFF</color>
+    <color name="text_primary">#FFE8EAED</color>
+    <color name="text_secondary">#FF9AA0A6</color>
+    <color name="icon_tint">#FFE8EAED</color>
+    <color name="drawer_handle">#4DE8EAED</color>
+    <color name="wallpaper_text_primary">#FFFFFFFF</color>
+    <color name="wallpaper_text_shadow">#B3000000</color>
+    <color name="icon_placeholder">#26FFFFFF</color>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <integer name="home_grid_columns">4</integer>
+    <integer name="drawer_grid_columns">4</integer>
+    <integer name="initial_dock_seed_count">4</integer>
+</resources>
