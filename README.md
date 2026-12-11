@@ -37,6 +37,18 @@ An ultra-lightweight, zero-bloat, offline-only AOSP-style Android Home Launcher 
 
 Download the latest APK (`fi-launcer-1.0.0.apk`) from the **Releases** tab.
 
+## Minimum Requirements
+
+### Device (Running the APK)
+- **Android Version:** Android 7.0 (Nougat, API 24) or higher (Target SDK 36)
+- **Permissions:** `REQUEST_DELETE_PACKAGES` only (to trigger the system app uninstall prompt); no internet, storage, location, or background permissions
+- **Network:** None required (100% offline)
+
+### Building from Source
+- **JDK:** Java 17 or newer (CI uses JDK 21)
+- **Android SDK:** Compile SDK 36 (`36.1`)
+- **Gradle:** Included wrapper (Gradle 9.3.1 / AGP 9.1.1)
+
 ## Build Locally
 
 ```bash
